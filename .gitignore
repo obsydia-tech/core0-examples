@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+leak-demo/data/
+leak-demo/leaked/
+examples/people-tokens.csv
